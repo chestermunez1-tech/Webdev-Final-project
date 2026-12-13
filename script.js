@@ -84,7 +84,7 @@ function login() {
 
         alert("Login successful!");
 
-        window.location.href = "main.html";
+        window.location.href = "index.html";
 
     }
     else {
