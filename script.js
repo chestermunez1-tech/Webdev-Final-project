@@ -96,26 +96,6 @@ function login() {
 
 
 
-function showPassword(inputID, buttonID) {
-
-    let passwordBox = document.getElementById(inputID);
-    let passwordButton = document.getElementById(buttonID);
-
-    if (passwordBox.type == "password") {
-
-        passwordBox.type = "text";
-        passwordButton.innerHTML = "Hide Password";
-
-    }
-    else {
-
-        passwordBox.type = "password";
-        passwordButton.innerHTML = "Show Password";
-
-    }
-}
-
-
 let currentUser = localStorage.getItem("currentUser");
 let classes = [];
 
