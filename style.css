@@ -1,0 +1,191 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f5fb;
+    color: #222;
+    padding: 25px;
+}
+
+.container {
+    max-width: 450px;
+    margin: 40px auto;
+}
+
+h1 {
+    text-align: center;
+    color: #172554;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #312e81;
+    margin-bottom: 15px;
+}
+
+.container h2,
+.container p {
+    text-align: center;
+}
+
+p {
+    color: #666;
+    margin: 12px 0;
+}
+
+form {
+    background-color: white;
+    padding: 22px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+fieldset {
+    border: 1px solid #d6d8e5;
+    border-radius: 7px;
+    padding: 15px;
+    margin-bottom: 18px;
+}
+
+legend {
+    color: #4338ca;
+    font-weight: bold;
+    padding: 5px;
+}
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #6366f1;
+}
+
+button {
+    background-color: #3730a3;
+    color: white;
+    border: none;
+    padding: 11px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px 0;
+}
+
+button:hover {
+    background-color: #4f46e5;
+}
+
+a {
+    color: #4f46e5;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.dashboard {
+    max-width: 1100px;
+    margin: auto;
+}
+
+header {
+    background-color: #172554;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: white;
+    margin: 0;
+}
+
+.content {
+    background-color: white;
+    padding: 22px;
+    border-radius: 10px;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+#todayClasses {
+    margin-top: 15px;
+}
+
+#todayClasses p {
+    text-align: left;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th {
+    background-color: #312e81;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f4f5fb;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .content {
+        padding: 12px;
+        overflow-x: auto;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+}
+
+@media print {
+    header button,
+    .content form,
+    .content > button {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+}

@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Klasefy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Klasefy</h1>
+        <h2>Create Account</h2>
+        <p>Organize your class schedule easily.</p>
+
+        <form>
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label>Full Name:</label>
+                <input type="text" id="rname" placeholder="Enter your full name">
+
+                <label>School:</label>
+                <input type="text" id="school" list="schoolList"
+                    placeholder="Enter your school">
+
+                <datalist id="schoolList">
+                    <option value="Marigondon Senior High School">
+                    <option value="University of Cebu">
+                    <option value="Cebu Technological University">
+                </datalist>
+            </fieldset>
+
+            <fieldset>
+                <legend>Account Information</legend>
+
+                <label>Username:</label>
+                <input type="text" id="username" placeholder="Create username">
+
+                <label>Password:</label>
+                <input type="password" id="rpass" placeholder="Create password">
+                <button type="button" id="btnpass" onclick="showPassword('rpass','btnpass')">
+                    Show Password
+                </button>
+
+                <label>Confirm Password:</label>
+                <input type="password" id="rcpass" placeholder="Confirm password">
+            </fieldset>
+
+            <button type="button" onclick="register()">Register</button>
+
+            <p>Already have an account? <a href="login.html">Login here</a></p>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klasefy | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <header>
+            <h1>Klasefy</h1>
+            <button onclick="logout()">Logout</button>
+        </header>
+
+        <!-- Student Information -->
+        <div class="content">
+            <h2 id="welcome">Welcome to Klasefy!</h2>
+            <p id="schoolName"></p>
+        </div>
+
+        <!-- Today's Classes -->
+        <div class="content">
+            <h2>Your Classes Today</h2>
+            <p id="todayDate"></p>
+
+            <div id="todayClasses">
+                <p>No classes scheduled for today.</p>
+            </div>
+        </div>
+
+        <!-- Add Class -->
+        <div class="content">
+            <h2>Add Class Schedule</h2>
+
+            <form>
+
+                <label>Subject:</label>
+                <input type="text" id="subject" placeholder="Enter subject">
+
+                <label>Day:</label>
+                <select id="day">
+                    <option value="">Select Day</option>
+                    <option>Monday</option>
+                    <option>Tuesday</option>
+                    <option>Wednesday</option>
+                    <option>Thursday</option>
+                    <option>Friday</option>
+                    <option>Saturday</option>
+                    <option>Sunday</option>
+                </select>
+
+                <label>Start Time:</label>
+                <input type="time" id="startTime">
+
+                <label>End Time:</label>
+                <input type="time" id="endTime">
+
+                <label>Room:</label>
+                <input type="text" id="room" placeholder="Enter room number">
+
+                <button type="button" onclick="addClass()">Add Class</button>
+
+            </form>
+        </div>
+
+        <!-- Weekly Timetable -->
+        <div class="content">
+            <h2>Weekly Timetable</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Subject</th>
+                        <th>Time</th>
+                        <th>Room</th>
+                    </tr>
+                </thead>
+
+                <tbody id="weeklySchedule"></tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
